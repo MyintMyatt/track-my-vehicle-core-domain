@@ -1,0 +1,27 @@
+package dev.orion.account.constant;
+
+public enum AdminAccountStatus implements AccountStatus {
+    PENDING("This account has been created but user has not verified yet."),
+    ACTIVE("This account is fully operational. user can log in and use app."),
+    INACTIVE("This account is unutilized state or has been placed in dormant often by user choice or extended lack of use."),
+    SUSPENDED("This account is temporarily lock out due to suspicious activity or policy violation."),
+    LOCKED("This account is temporarily inaccessible due to too many failed login attempts often."),
+    CLOSED("This account is permanently closed or deleted.");;
+
+
+    private final String description;
+
+    AdminAccountStatus(String desc) {
+        description = desc;
+    }
+
+    @Override
+    public String getName() {
+        return name();
+    }
+
+    @Override
+    public String getDisplayName() {
+        return this.description;
+    }
+}
