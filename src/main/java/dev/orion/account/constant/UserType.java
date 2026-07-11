@@ -1,6 +1,6 @@
 package dev.orion.account.constant;
 
-import dev.orion.common.utils.EnumResponse;
+import dev.orion.commons.utils.EnumResponse;
 
 public enum UserType implements EnumResponse {
     SUPER_ADMIN("super admin"),

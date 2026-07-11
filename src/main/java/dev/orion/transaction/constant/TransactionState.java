@@ -1,6 +1,7 @@
 package dev.orion.transaction.constant;
 
-import dev.orion.common.utils.EnumResponse;
+
+import dev.orion.commons.utils.EnumResponse;
 
 /**
  *
