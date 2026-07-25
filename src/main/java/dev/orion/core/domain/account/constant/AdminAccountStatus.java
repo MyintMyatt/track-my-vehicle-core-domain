@@ -1,4 +1,4 @@
-package dev.orion.account.constant;
+package dev.orion.core.domain.account.constant;
 
 public enum AdminAccountStatus implements AccountStatus {
     PENDING("This account has been created but user has not verified yet."),

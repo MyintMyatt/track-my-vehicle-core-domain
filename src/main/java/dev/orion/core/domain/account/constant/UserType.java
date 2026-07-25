@@ -1,4 +1,4 @@
-package dev.orion.account.constant;
+package dev.orion.core.domain.account.constant;
 
 import dev.orion.commons.utils.EnumResponse;
 

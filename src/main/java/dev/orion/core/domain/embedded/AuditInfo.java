@@ -1,6 +1,6 @@
-package dev.orion.embedded;
+package dev.orion.core.domain.embedded;
 
-import dev.orion.auditor.Auditor;
+import dev.orion.core.domain.auditor.Auditor;
 import jakarta.persistence.*;
 import lombok.Data;
 import org.springframework.data.annotation.CreatedBy;
@@ -17,7 +17,7 @@ public class AuditInfo {
     private boolean deleted;
 
     @CreatedDate
-    @Column(name = "created_at")
+    @Column(name = "created_at", insertable = false, updatable = false)
     private LocalDateTime createdAt;
 
     @CreatedBy
@@ -29,7 +29,7 @@ public class AuditInfo {
     private Auditor createdBy;
 
     @LastModifiedDate
-    @Column(name = "updated_at")
+    @Column(name = "updated_at", insertable = false)
     private LocalDateTime updateAt;
 
     @LastModifiedBy

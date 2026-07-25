@@ -1,5 +1,4 @@
-package dev.orion.auditor;
-
+package dev.orion.core.domain.auditor;
 import jakarta.persistence.Embeddable;
 import lombok.AllArgsConstructor;
 import lombok.Builder;

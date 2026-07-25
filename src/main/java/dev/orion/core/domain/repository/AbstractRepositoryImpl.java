@@ -1,4 +1,4 @@
-package dev.orion.repository;
+package dev.orion.core.domain.repository;
 
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.LockModeType;

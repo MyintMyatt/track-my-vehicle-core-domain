@@ -1,4 +1,4 @@
-package dev.orion.common.constant;
+package dev.orion.core.domain.common.constant;
 
 public enum SystemType {
     PORTAL, DRIVER, EMPLOYEE

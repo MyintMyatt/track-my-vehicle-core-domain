@@ -1,4 +1,4 @@
-package dev.orion.transaction.constant;
+package dev.orion.core.domain.transaction.constant;
 
 
 import dev.orion.commons.utils.EnumResponse;

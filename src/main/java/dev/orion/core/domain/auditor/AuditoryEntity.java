@@ -1,6 +1,6 @@
-package dev.orion.auditor;
+package dev.orion.core.domain.auditor;
 
-import dev.orion.embedded.AuditInfo;
+import dev.orion.core.domain.embedded.AuditInfo;
 import jakarta.persistence.Embedded;
 import jakarta.persistence.EntityListeners;
 import jakarta.persistence.MappedSuperclass;
