@@ -2,6 +2,7 @@ package dev.orion.core.domain.repository;
 
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.LockModeType;
+import jakarta.persistence.NoResultException;
 import jakarta.persistence.criteria.CriteriaBuilder;
 import jakarta.persistence.criteria.CriteriaDelete;
 import jakarta.persistence.criteria.CriteriaQuery;
@@ -62,9 +63,13 @@ public class AbstractRepositoryImpl<T, ID> extends SimpleJpaRepository<T, ID> im
 
     @Override
     public <R> Optional<R> findOne(Function<CriteriaBuilder, CriteriaQuery<R>> queryFunc) {
-        var criteriaQuery = queryFunc.apply(entityManager.getCriteriaBuilder());
-        var query = entityManager.createQuery(criteriaQuery);
-        return Optional.ofNullable(query.getSingleResult());
+        try {
+            var criteriaQuery = queryFunc.apply(entityManager.getCriteriaBuilder());
+            var query = entityManager.createQuery(criteriaQuery);
+            return Optional.of(query.getSingleResult());
+        }catch (NoResultException e){
+            return Optional.empty();
+        }
     }
 
     @Override
